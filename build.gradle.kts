@@ -11,9 +11,9 @@ import java.nio.channels.Channels
 import java.nio.file.Files
 import java.nio.file.Paths
 
-val serverJarHash = "4de310c8c4f4a8ab4574246c1d63e3de3af1444d"
-val serverMappingsHash = "98a1398dc4144f92e10dd6967a231763741952e7"
-val serverJarVersion = "1.17-rc1"
+val serverJarHash = "a16d67e5807f57fc4e550299cf20226194497dc2"
+val serverMappingsHash = "f6cae1c5c1255f68ba4834b16a0da6a09621fe13"
+val serverJarVersion = "1.17.1"
 
 group = "org.geysermc.mappings-generator"
 version = "1.1.0"

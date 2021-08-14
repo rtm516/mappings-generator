@@ -30,7 +30,6 @@ import org.reflections.Reflections;
 
 import java.awt.Color;
 import java.io.*;
-import java.io.*;
 import java.lang.reflect.Type;
 import java.util.*;
 import java.util.List;
@@ -713,7 +712,7 @@ public class MappingsGenerator {
         finalOutput = finalOutput.substring(0, finalOutput.length() - 2) + ";";
 
         try {
-            BufferedWriter writer = new BufferedWriter(new FileWriter("./map_colors.txt"));
+            BufferedWriter writer = new BufferedWriter(new FileWriter("./mappings/map_colors.txt"));
             writer.write(finalOutput);
             writer.close();
             System.out.println("Finished map color writing process!");
